@@ -1,6 +1,6 @@
 {
   "name": "dsh-composer-prediction",
-  "version": "0.7.8",
+  "version": "0.7.9",
   "description": "ChatGPT-style composer predictions for DeepSeek Harness: after each assistant turn, suggest the user's next message as ghost text in the composer. Tab accepts, Escape dismisses.",
   "type": "module",
   "main": "lib/index.js",
@@ -8,11 +8,11 @@
   "author": "Amir Bazylkhanov (https://github.com/Amir-Bazylkhanov)",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Amir-Bazylkhanov/dsh-composer-prediction.git"
+    "url": "git+https://github.com/linhay-dsh-community/dsh-composer-prediction.git"
   },
-  "homepage": "https://github.com/Amir-Bazylkhanov/dsh-composer-prediction#readme",
+  "homepage": "https://github.com/linhay-dsh-community/dsh-composer-prediction#readme",
   "bugs": {
-    "url": "https://github.com/Amir-Bazylkhanov/dsh-composer-prediction/issues"
+    "url": "https://github.com/linhay-dsh-community/dsh-composer-prediction/issues"
   },
   "publishConfig": {
     "access": "public"
@@ -55,7 +55,7 @@
     "NOTICE"
   ],
   "engines": {
-    "dsh": ">=0.2.0-rc.2 <0.3.0-0"
+    "dsh": ">=0.2.0-rc.2 <0.3.0-0 || ^0.3.0-rc.1"
   },
   "scripts": {
     "build": "node scripts/build-client.mjs",
@@ -66,6 +66,6 @@
   },
   "peerDependencies": {
     "@deepseek-ai/cordis": "^4.0.0",
-    "react": "^18.2.0"
+    "react": "^18.2.0 || ^19.3.1"
   }
 }

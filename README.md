@@ -1,5 +1,7 @@
 # dsh-composer-prediction
 
+Maintained fork of [Amir-Bazylkhanov/dsh-composer-prediction](https://github.com/Amir-Bazylkhanov/dsh-composer-prediction). This copy lives at [linhay-dsh-community/dsh-composer-prediction](https://github.com/linhay-dsh-community/dsh-composer-prediction). `0.7.9` only widens `engines.dsh` so Desktop `0.3.0-rc.1` can load `0.7.8`.
+
 ChatGPT-style **composer predictions** for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness).
 
 After each assistant turn, the plugin asks a cheap chat model for the message you

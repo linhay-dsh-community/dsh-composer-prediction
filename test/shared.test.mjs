@@ -8,12 +8,21 @@ import {
 	extractTail,
 	lastAssistantSeq,
 	normalizeSuggestion,
+	ROUTE,
 	sanitizeConfigPatch,
 	toApiMessages,
 } from '../lib/shared.js'
 
 const user = (text, seq = 1) => ({ kind: 'user', seq, content: [{ kind: 'text', text }] })
 const assistant = (text, seq = 2) => ({ kind: 'assistant', seq, blocks: [{ kind: 'text', text }] })
+
+test('the loopback route uses segments DSH 0.3 accepts', () => {
+	const endpoint = ROUTE.startsWith('/api/') ? ROUTE.slice('/api/'.length) : ''
+	const segment = /^[A-Za-z0-9_$.-]+$/
+	assert.notEqual(endpoint, '')
+	for (const part of endpoint.split('/')) assert.match(part, segment)
+	assert.equal(ROUTE.includes('-'), false)
+})
 
 test('normalizeSuggestion strips quoting and speaker labels', () => {
 	assert.equal(normalizeSuggestion('"Add a regression test for this fix."'), 'Add a regression test for this fix.')

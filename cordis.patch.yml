@@ -1,7 +1,7 @@
 # dsh-composer-prediction bundle patch: inserts the host half into the
 # composition. The host half persists its own config document
 # (`<dsh home>/composer-predict.json`) and owns the loopback RPC route
-# /api/composer-predict/rpc:
+# /api/composer_predict/rpc:
 #   config.get / config.set - read / merge-persist the config document
 #   predict                 - one next-user-message prediction
 #   cancel                  - abort an in-flight prediction by requestId

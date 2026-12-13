@@ -1,6 +1,6 @@
 # dsh-composer-prediction
 
-Maintained fork of [Amir-Bazylkhanov/dsh-composer-prediction](https://github.com/Amir-Bazylkhanov/dsh-composer-prediction). This copy lives at [linhay-dsh-community/dsh-composer-prediction](https://github.com/linhay-dsh-community/dsh-composer-prediction). `0.7.9` only widens `engines.dsh` so Desktop `0.3.0-rc.1` can load `0.7.8`.
+Maintained fork of [Amir-Bazylkhanov/dsh-composer-prediction](https://github.com/Amir-Bazylkhanov/dsh-composer-prediction). This copy lives at [linhay-dsh-community/dsh-composer-prediction](https://github.com/linhay-dsh-community/dsh-composer-prediction). `0.7.9` widens `engines.dsh` for Desktop `0.3.0-rc.1`. `0.7.10` moves the loopback route to `/api/composer_predict/rpc` because that release rejects `-` in exact Fetch route segments.
 
 ChatGPT-style **composer predictions** for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness).
 
@@ -130,7 +130,7 @@ feature. The console logs `[composer-predict] …` in both cases.
 ```
  host half (lib/index.js, lib/handler.js)
    ├─ config document `composer-predict.json`  → $DSH_HOME
-   └─ POST /api/composer-predict/rpc         → config.get / config.set / predict / cancel
+   └─ POST /api/composer_predict/rpc         → config.get / config.set / predict / cancel
                                                 └─ chat completion → normalizeSuggestion()
 
  browser half (lib/client.js)
